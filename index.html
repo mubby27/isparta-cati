@@ -56,14 +56,14 @@ footer{background:#1d2330;color:#c5cad6;padding:30px 0;font-size:.92rem}footer a
 <body>
 <header class="top"><div class="wrap">
   <a class="logo" href="/">Isparta <span>Çatı Ustası</span></a>
-  <a class="callbtn" href="tel:+905411508239" data-phone>📞 Hemen Ara</a>
+  <a class="callbtn" href="tel:+905411508239" data-phone>💬 WhatsApp</a>
 </div></header>
 
 <section class="hero"><div class="wrap">
   <h1>Isparta Çatı Ustası: Çatı Tamiri, Aktarma ve İzolasyon</h1>
-  <p class="lead">Tavanda su lekesi, kayan kiremit, kar sonrası akıtan oluk… Isparta'da çatı sorununuzu anlatın, bölgenizde çalışan deneyimli bir çatı ustası sizi arasın ve yerinde keşif yapsın.</p>
+  <p class="lead">Tavanda su lekesi, kayan kiremit, kar sonrası akıtan oluk… Isparta'da çatı sorununuzu WhatsApp'tan yazın, bölgenizde çalışan deneyimli bir çatı ustası sizinle iletişime geçsin ve yerinde keşif yapsın.</p>
   <div class="ctas">
-    <a class="btn p" href="tel:+905411508239" data-phone>📞 Ücretsiz keşif için arayın</a>
+    <a class="btn p" href="tel:+905411508239" data-phone>💬 WhatsApp'tan yazın – ücretsiz keşif</a>
     <a class="btn s" href="#talep">Talep formunu doldurun</a>
   </div>
   <div class="trust"><span>✔ Isparta merkez ve 12 ilçe</span><span>✔ Talep ücretsiz</span><span>✔ Yazılı teklif isteme rehberi</span></div>
@@ -120,7 +120,7 @@ footer{background:#1d2330;color:#c5cad6;padding:30px 0;font-size:.92rem}footer a
 <section style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap">
   <h2>Nasıl Çalışır?</h2>
   <div class="steps">
-    <div class="card"><h3>Sorununuzu anlatın</h3><p>Arayın veya formu doldurun: adres bölgesi, sorun ve varsa fotoğraf.</p></div>
+    <div class="card"><h3>Sorununuzu anlatın</h3><p>WhatsApp'tan yazın veya formu doldurun: adres bölgesi, sorun ve varsa fotoğraf.</p></div>
     <div class="card"><h3>Usta sizi arar</h3><p>Talebiniz, bölgenizde çalışan bağımsız bir çatı ustasına iletilir.</p></div>
     <div class="card"><h3>Keşif ve yazılı teklif</h3><p>Usta yerinde bakar, yapılacak işi ve fiyatı yazılı olarak bildirir.</p></div>
     <div class="card"><h3>Karar sizin</h3><p>Teklifi kabul etmek zorunda değilsiniz. İşi ve ödemeyi doğrudan ustayla konuşursunuz.</p></div>
@@ -149,7 +149,7 @@ footer{background:#1d2330;color:#c5cad6;padding:30px 0;font-size:.92rem}footer a
 
 <section id="talep"><div class="wrap">
   <h2>Ücretsiz Keşif Talebi</h2>
-  <p class="sub">Formu gönderdiğinizde WhatsApp açılır ve mesajınız hazır gelir. Dilerseniz doğrudan da arayabilirsiniz.</p>
+  <p class="sub">Formu gönderdiğinizde WhatsApp açılır ve mesajınız hazır gelir. Dilerseniz yukarıdaki WhatsApp butonundan doğrudan da yazabilirsiniz.</p>
   <form class="card" id="f">
     <div class="row">
       <div><label for="ad">Adınız</label><input id="ad" required></div>
@@ -175,16 +175,17 @@ footer{background:#1d2330;color:#c5cad6;padding:30px 0;font-size:.92rem}footer a
 </div></section>
 
 <footer><div class="wrap">
-  <p><b>Isparta Çatı Ustası</b> · <a href="tel:+905411508239" data-phone>Telefon</a></p>
+  <p><b>Isparta Çatı Ustası</b> · <a href="tel:+905411508239" data-phone>WhatsApp</a></p>
   <p>Bu site bir <b>yönlendirme hizmetidir</b>. Talepleri Isparta ve ilçelerinde çalışan bağımsız çatı ustalarına iletiriz; çatı işlerini, fiyatlandırmayı ve garantiyi işi üstlenen usta sağlar. Sözleşme ve ödeme doğrudan siz ve usta arasındadır.</p>
   <p class="note" style="color:#9aa2b1">© 2027 Isparta Çatı Ustası</p>
 </div></footer>
-<a class="mcall" href="tel:+905411508239" data-phone>📞 Hemen Ara – Ücretsiz Keşif</a>
+<a class="mcall" href="tel:+905411508239" data-phone>💬 WhatsApp'tan Yazın – Ücretsiz Keşif</a>
 
 <script>
 // Owner sets this once; all call/WhatsApp links update.
 const PHONE = "+905411508239";
-document.querySelectorAll('[data-phone]').forEach(a=>a.href='tel:'+PHONE);
+const WA='https://wa.me/'+PHONE.replace(/\D/g,'')+'?text='+encodeURIComponent('Merhaba, Isparta Çatı Ustası sitesinden yazıyorum. Çatı için keşif istiyorum.');
+document.querySelectorAll('[data-phone]').forEach(a=>{a.href=WA;a.target='_blank';a.rel='noopener'});
 function calc(){
   const w=+w_.value,l=+l_.value,o=+o_.value,p=+p_.value,t=+t_.value;
   if(!(w>0&&l>0)){res.textContent='Ölçüleri girin.';return}
