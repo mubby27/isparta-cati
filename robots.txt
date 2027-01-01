@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mubby27.github.io/isparta-cati/sitemap.xml
